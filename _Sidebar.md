@@ -18,3 +18,6 @@
   * [**ARP Actions**](https://github.com/ElectronicCats/flipper-ENC28J60-ethernet/wiki/2.-Understanding-Flipper-Ethernet-App#arp-actions)
   * [**Read Caps**](https://github.com/ElectronicCats/flipper-ENC28J60-ethernet/wiki/2.-Understanding-Flipper-Ethernet-App#read-caps)
 ***
+
+# [**FAQs**](https://github.com/ElectronicCats/flipper-ENC28J60-ethernet/wiki/FAQs)
+  * [**My question is not here!**](https://github.com/ElectronicCats/flipper-ENC28J60-ethernet/wiki/FAQs#my-question-is-not-here-%EF%B8%8F)
