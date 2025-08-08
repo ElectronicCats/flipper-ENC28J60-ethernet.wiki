@@ -11,4 +11,9 @@ This makes the app a powerful tool for network analysis, troubleshooting, securi
 
 This wiki will focus on the Flipper App, if you want to learn more about the board itself visit [Flipper Add‐On: Ethernet](https://github.com/ElectronicCats/flipper-addons/wiki/7.-Flipper-Add%E2%80%90On:-Ethernet)
 
-****
+
+<div align="center">
+ <a href="https://github.com/ElectronicCats/flipper-ENC28J60-ethernet/wiki/1.-First-steps-with-Flipper-Ethernet-app">
+  Next page →
+ </a>
+</div>
