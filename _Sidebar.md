@@ -6,7 +6,7 @@
 
 ***
 
-# [**First Steps Flipper Ethernet app**](https://github.com/ElectronicCats/flipper-SX1262-LoRa/wiki/1.-First-Steps-Flipper-LoRa-Relay-app)
+# [**First Steps Flipper Ethernet app**](https://github.com/ElectronicCats/flipper-ENC28J60-ethernet/wiki/1.-First-steps-with-Flipper-Ethernet-app)
   * [**Requirements**](https://github.com/ElectronicCats/flipper-ENC28J60-ethernet/wiki/1.-First-steps-with-Flipper-Ethernet-app#requirements)
   * [**Installation steps**](https://github.com/ElectronicCats/flipper-ENC28J60-ethernet/wiki/1.-First-steps-with-Flipper-Ethernet-app#installation-steps)
 
