@@ -20,4 +20,4 @@
 ***
 
 # [**FAQs**](https://github.com/ElectronicCats/flipper-ENC28J60-ethernet/wiki/FAQs)
-  * [**My question is not here!**](https://github.com/ElectronicCats/flipper-ENC28J60-ethernet/wiki/FAQs#my-question-is-not-here-%EF%B8%8F)
+  * [**My question is not here!😶‍🌫️**](https://github.com/ElectronicCats/flipper-ENC28J60-ethernet/wiki/FAQs#my-question-is-not-here-%EF%B8%8F)
