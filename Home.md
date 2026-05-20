@@ -9,7 +9,7 @@ This makes the app a powerful tool for network analysis, troubleshooting, securi
 </p>
 
 
-This wiki will focus on the Flipper App, if you want to learn more about the board itself visit [Flipper Add‐On: Ethernet](https://github.com/ElectronicCats/flipper-addons/wiki/7.-Flipper-Add%E2%80%90On:-Ethernet)
+This wiki will focus on the Flipper App. If you want to learn more about the board itself, visit [Flipper Add‐On: Ethernet](https://github.com/ElectronicCats/flipper-addons/wiki/7.-Flipper-Add%E2%80%90On:-Ethernet)
 
 
 <div align="center">
