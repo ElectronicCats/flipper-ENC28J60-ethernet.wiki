@@ -13,7 +13,11 @@
 ***
 
 # [**Understanding Flipper Ethernet App**](https://github.com/ElectronicCats/flipper-ENC28J60-ethernet/wiki/2.-Understanding-Flipper-Ethernet-App)
+  * [**Administration**](https://github.com/ElectronicCats/flipper-ENC28J60-ethernet/wiki/2.-Understanding-Flipper-Ethernet-App#ethernet-administration)
+  * [**Pentesting**](https://github.com/ElectronicCats/flipper-ENC28J60-ethernet/wiki/2.-Understanding-Flipper-Ethernet-App#ethernet-pentesting)
   * [**Settings**](https://github.com/ElectronicCats/flipper-ENC28J60-ethernet/wiki/2.-Understanding-Flipper-Ethernet-App#settings)
+  * [**Auditing Considerations**](https://github.com/ElectronicCats/flipper-ENC28J60-ethernet/wiki/2.-Understanding-Flipper-Ethernet-App#network-auditing-considerations)
+
 ***
 
 # [**Ethernet Administration**](https://github.com/ElectronicCats/flipper-ENC28J60-ethernet/wiki/3.-Ethernet-Administration)
