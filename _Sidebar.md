@@ -18,11 +18,13 @@
   * [**Ping Host**](https://github.com/ElectronicCats/flipper-ENC28J60-ethernet/wiki/2.-Understanding-Flipper-Ethernet-App#ping-host)
   * [**Scan Ports**](https://github.com/ElectronicCats/flipper-ENC28J60-ethernet/wiki/2.-Understanding-Flipper-Ethernet-App#scan-ports)
   * [**Detect OS (Experimental)**](https://github.com/ElectronicCats/flipper-ENC28J60-ethernet/wiki/2.-Understanding-Flipper-Ethernet-App#detect-os-experimental)
+  * [**Settings**](https://github.com/ElectronicCats/flipper-ENC28J60-ethernet/wiki/2.-Understanding-Flipper-Ethernet-App#settings)
+***
+
+# [**Ethernet Pentesting**](https://github.com/ElectronicCats/flipper-ENC28J60-ethernet/wiki/4.-Ethernet-Pentesting)
   * [**ARP Actions**](https://github.com/ElectronicCats/flipper-ENC28J60-ethernet/wiki/2.-Understanding-Flipper-Ethernet-App#arp-actions)
   * [**Packet Sniffer**](https://github.com/ElectronicCats/flipper-ENC28J60-ethernet/wiki/2.-Understanding-Flipper-Ethernet-App#packet-sniffer)
   * [**View Packets**](https://github.com/ElectronicCats/flipper-ENC28J60-ethernet/wiki/2.-Understanding-Flipper-Ethernet-App#view-packets)
-  * [**Settings**](https://github.com/ElectronicCats/flipper-ENC28J60-ethernet/wiki/2.-Understanding-Flipper-Ethernet-App#settings)
-***
 
 # [**FAQs**](https://github.com/ElectronicCats/flipper-ENC28J60-ethernet/wiki/FAQs)
   * [**My question is not here!😶‍🌫️**](https://github.com/ElectronicCats/flipper-ENC28J60-ethernet/wiki/FAQs#my-question-is-not-here-%EF%B8%8F)
