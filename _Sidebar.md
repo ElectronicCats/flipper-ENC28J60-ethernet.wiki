@@ -22,9 +22,9 @@
 ***
 
 # [**Ethernet Pentesting**](https://github.com/ElectronicCats/flipper-ENC28J60-ethernet/wiki/4.-Ethernet-Pentesting)
-  * [**ARP Actions**](https://github.com/ElectronicCats/flipper-ENC28J60-ethernet/wiki/2.-Understanding-Flipper-Ethernet-App#arp-actions)
-  * [**Packet Sniffer**](https://github.com/ElectronicCats/flipper-ENC28J60-ethernet/wiki/2.-Understanding-Flipper-Ethernet-App#packet-sniffer)
-  * [**View Packets**](https://github.com/ElectronicCats/flipper-ENC28J60-ethernet/wiki/2.-Understanding-Flipper-Ethernet-App#view-packets)
+  * [**ARP Actions**](https://github.com/ElectronicCats/flipper-ENC28J60-ethernet/wiki/4.-Ethernet-Pentesting#arp-actions)
+  * [**Packet Sniffer**](https://github.com/ElectronicCats/flipper-ENC28J60-ethernet/wiki/4.-Ethernet-Pentesting#packet-sniffer)
+  * [**View Packets**](https://github.com/ElectronicCats/flipper-ENC28J60-ethernet/wiki/4.-Ethernet-Pentesting#view-packets)
 
 # [**FAQs**](https://github.com/ElectronicCats/flipper-ENC28J60-ethernet/wiki/FAQs)
   * [**My question is not here!😶‍🌫️**](https://github.com/ElectronicCats/flipper-ENC28J60-ethernet/wiki/FAQs#my-question-is-not-here-%EF%B8%8F)
